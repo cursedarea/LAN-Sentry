@@ -1,6 +1,6 @@
 """
 LAN-Sentry CLI Entrypoint
-Author: loveslaw
+Author: Cherry
 """
 
 import argparse

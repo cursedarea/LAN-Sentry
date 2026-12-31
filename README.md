@@ -42,7 +42,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/loveslaw/LAN-Sentry.git
+git clone https://github.com/cursedarea/LAN-Sentry.git
 cd LAN-Sentry
 
 # Install dependencies
@@ -109,4 +109,4 @@ python -m pytest tests/ -v
 ## 📜 License
 
 Distributed under the [MIT License](LICENSE).
-Author: **loveslaw**
+Author: **Cherry**

@@ -1,6 +1,6 @@
 """
 Rich Terminal UI for LAN-Sentry
-Author: loveslaw
+Author: Cherry
 """
 
 from typing import List
@@ -21,7 +21,7 @@ BANNER = """[bold red]
   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝     ╚══════╝╚══════╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   
 [/bold red]
 [dim cyan]  High-Speed LAN Sniffer · Port Auditor · Intruder Detection Webhooks[/dim cyan]
-[dim white]  Author: loveslaw | Version: 1.0.0[/dim white]
+[dim white]  Author: Cherry | Version: 1.0.0[/dim white]
 """
 
 
