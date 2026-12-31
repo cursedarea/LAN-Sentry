@@ -23,6 +23,12 @@
 
 ---
 
+## 🖥️ Demo
+
+![LAN-Sentry CLI help output](docs/demo.svg)
+
+---
+
 ## ⚡ Overview
 
 **LAN-Sentry** is a lightweight, asynchronous network security monitor and intruder alerting daemon built in pure Python. It conducts lightning-fast subnet host discovery, inspects local ARP caches, resolves hardware OUI manufacturers, audits exposed service ports, and sounds the alarm whenever an unauthorized foreign device enters your local Wi-Fi or LAN.

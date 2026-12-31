@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="478" viewBox="0 0 900 478" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" xml:space="preserve">
+  <rect width="900" height="478" rx="12" fill="#0d1117"/>
+  <path d="M12 0h876a12 12 0 0 1 12 12v24H0V12A12 12 0 0 1 12 0z" fill="#161b22"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" fill="#8b949e" font-size="12">LAN-Sentry — CLI</text>
+  <text x="20" y="58" fill="#7ee787">$ python main.py --help</text>
+  <text x="20" y="75" fill="#c9d1d9"></text>
+  <text x="20" y="92" fill="#79c0ff">  ██╗      █████╗ ███╗   ██╗     ███████╗███████╗███╗   ██╗████████╗██████╗ ██╗   ██╗</text>
+  <text x="20" y="109" fill="#79c0ff">  ██║     ██╔══██╗████╗  ██║     ██╔════╝██╔════╝████╗  ██║╚══██╔══╝██╔══██╗╚██╗ ██╔╝</text>
+  <text x="20" y="126" fill="#79c0ff">  ██║     ███████║██╔██╗ ██║     ███████╗█████╗  ██╔██╗ ██║   ██║   ██████╔╝ ╚████╔╝</text>
+  <text x="20" y="143" fill="#79c0ff">  ██║     ██╔══██║██║╚██╗██║     ╚════██║██╔══╝  ██║╚██╗██║   ██║   ██╔══██╗  ╚██╔╝</text>
+  <text x="20" y="160" fill="#79c0ff">  ███████╗██║  ██║██║ ╚████║     ███████║███████╗██║ ╚████║   ██║   ██║  ██║   ██║</text>
+  <text x="20" y="177" fill="#79c0ff">  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝     ╚══════╝╚══════╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝</text>
+  <text x="20" y="194" fill="#c9d1d9">  High-Speed LAN Sniffer · Port Auditor · Intruder Detection Webhooks</text>
+  <text x="20" y="211" fill="#8b949e">  Author: Cherry | Version: 1.0.0</text>
+  <text x="20" y="228" fill="#c9d1d9"></text>
+  <text x="20" y="245" fill="#c9d1d9">usage: main.py [-h] {scan,watch,authorize,list-authorized} ...</text>
+  <text x="20" y="262" fill="#c9d1d9"></text>
+  <text x="20" y="279" fill="#c9d1d9">LAN-Sentry - Local Subnet Sniffer &amp; Intruder Alert</text>
+  <text x="20" y="296" fill="#c9d1d9"></text>
+  <text x="20" y="313" fill="#c9d1d9">positional arguments:</text>
+  <text x="20" y="330" fill="#c9d1d9">  {scan,watch,authorize,list-authorized}</text>
+  <text x="20" y="347" fill="#c9d1d9">    scan                Perform a quick scan of the local subnet</text>
+  <text x="20" y="364" fill="#c9d1d9">    watch               Continuous monitoring and intruder alert daemon</text>
+  <text x="20" y="381" fill="#c9d1d9">    authorize           Add a device MAC/IP to the trusted list</text>
+  <text x="20" y="398" fill="#c9d1d9">    list-authorized     List all authorized devices</text>
+  <text x="20" y="415" fill="#c9d1d9"></text>
+  <text x="20" y="432" fill="#c9d1d9">options:</text>
+  <text x="20" y="449" fill="#c9d1d9">  -h, --help            show this help message and exit</text>
+</svg>
